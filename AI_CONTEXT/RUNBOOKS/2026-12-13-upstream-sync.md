@@ -20,4 +20,5 @@
 
 ## 后续验证
 
-- 2026-12-13，用户确认已自行更新 `GLADOS_COOKIES` Secret。本记录仅确认用户完成操作，不记录或读取 Secret 值。待触发并检查下一次工作流结果。
+- 2026-12-13，用户确认已自行更新 `GLADOS_COOKIES` Secret。本记录不记录或读取 Secret 值。纯文档提交触发的运行 `49109263680` 于北京时间 20:25 完成：成功 0、失败 1；`glados-facility.com` 状态探测命中登录（剩余 11 天），签到 challenge 要求 Turnstile，随后服务端返回 `code=6, Bot check-in is not allowed.`。因此域名与 Cookie 已正确配置，Actions 纯 HTTP 版仍无法签到。
+- 用户已在已登录浏览器的站点页面看到 “Done for today”，积分历史有当日 `checkin +2`；这证明当天已签到，不证明 Actions 自动签到成功。后续若需无人值守自动签到，需改为上游浏览器扩展方案并验证，且浏览器需保持运行。
